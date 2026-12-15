@@ -1,0 +1,6 @@
+{
+  "name": "Điện Máy Pro",
+  "description": "Ứng dụng quản lý hàng hóa, tài sản, tồn kho, nhập hàng 5 ảnh AI tra thông số Google, bán hàng xuất PDF/in WiFi và xem báo giá Excel cho cửa hàng điện máy.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

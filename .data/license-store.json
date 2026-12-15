@@ -1,0 +1,23 @@
+{
+  "signingSecret": "c0f21048dfc0bdb09d4312fc6746daa9b5548d1b1cace404ca8a993b85c71376",
+  "defaultTrialSeeded": true,
+  "issuedKeys": [
+    {
+      "id": "lic_trial_09101990",
+      "key": "09101990",
+      "holderName": "Khách dùng thử 7 ngày",
+      "planId": "trial_7d",
+      "planLabel": "Dùng thử 7 ngày",
+      "durationDays": 7,
+      "allowedFeatures": [
+        "all"
+      ],
+      "status": "unused",
+      "createdAt": "2026-12-03T01:01:04.953Z",
+      "expiresAt": null,
+      "note": "Key dùng thử 7 ngày (09101990)",
+      "maxDevices": 9999,
+      "deviceActivations": {}
+    }
+  ]
+}
